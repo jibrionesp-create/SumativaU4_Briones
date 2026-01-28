@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Logros | Napoleón Bonaparte</title>
+
+    <style>
+        :root {
+            --oro: #d4af37;
+            --marron: #2b1d0e;
+            --pergamino: #f5e6c8;
+            --oscuro: #1a1108;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Georgia", serif;
+            background: radial-gradient(circle at top, #3b2612, var(--oscuro));
+            color: var(--pergamino);
+            line-height: 1.7;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to bottom, #3b2612, #1a1108);
+            border-bottom: 5px solid var(--oro);
+        }
+
+        header h1 {
+            color: var(--oro);
+            font-size: 3rem;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        /* ====== BLOQUES DE LOGROS ====== */
+        .logro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 70px;
+        }
+
+        .logro:nth-child(even) {
+            direction: rtl;
+        }
+
+        .logro:nth-child(even) * {
+            direction: ltr;
+        }
+
+        .logro img {
+            width: 100%;
+            border: 4px solid var(--oro);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+        }
+
+        .logro h2 {
+            color: var(--oro);
+            margin-bottom: 15px;
+        }
+
+        .logro p {
+            text-align: justify;
+            font-size: 1.05rem;
+        }
+
+        /* ====== BOTÓN ====== */
+        .volver {
+            text-align: center;
+            margin-top: 80px;
+        }
+
+        .volver button {
+            background: linear-gradient(to right, var(--oro), #b89b5e);
+            color: var(--oscuro);
+            border: none;
+            padding: 14px 40px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+            transition: all 0.3s ease;
+        }
+
+        .volver button:hover {
+            transform: scale(1.08);
+            background: linear-gradient(to right, #f1d27a, var(--oro));
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--oscuro);
+            border-top: 4px solid var(--oro);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Logros Destacados</h1>
+</header>
+
+<main>
+
+    <!-- LOGRO 1 -->
+    <section class="logro fade">
+        <img src="logro1.png" alt="Liderazgo Estratégico">
+        <div>
+            <h2>Logro 1: Liderazgo Estratégico</h2>
+            <p>
+                Siempre he considerado mi capacidad de liderar como uno de mis mayores logros.
+                Me esfuerzo por guiar con claridad, firmeza y respeto, y disfruto ver cómo mis
+                decisiones ayudan a dar dirección y estabilidad. Para mí, liderar es inspirar,
+                no imponer, y ese enfoque ha marcado una diferencia en cada proyecto que emprendo.
+            </p>
+        </div>
+    </section>
+
+    <!-- LOGRO 2 -->
+    <section class="logro fade">
+        <img src="logro2.png" alt="Superación de Desafíos">
+        <div>
+            <h2>Logro 2: Superación de Desafíos</h2>
+            <p>
+                A lo largo de mi vida me he enfrentado a situaciones complejas, pero siempre he
+                encontrado la manera de transformarlas en oportunidades. Cada obstáculo me ha
+                enseñado algo nuevo y me ha permitido crecer. Superar esos momentos difíciles
+                con determinación es uno de los logros que más valoro.
+            </p>
+        </div>
+    </section>
+
+    <!-- LOGRO 3 -->
+    <section class="logro fade">
+        <img src="logro3.png" alt="Disciplina Constante">
+        <div>
+            <h2>Logro 3: Disciplina Constante</h2>
+            <p>
+                La disciplina es una parte esencial de mi identidad. Gracias a ella he logrado
+                mantenerme firme en mis metas, trabajar de forma ordenada y avanzar incluso cuando
+                el camino se vuelve complicado. Este hábito me ha permitido conseguir objetivos
+                importantes y convertirme en alguien confiable y enfocado.
+            </p>
+        </div>
+    </section>
+
+    <!-- LOGRO 4 -->
+    <section class="logro fade">
+        <img src="logro4.png" alt="Influencia Inspiradora">
+        <div>
+            <h2>Logro 4: Influencia Inspiradora</h2>
+            <p>
+                Uno de mis logros más significativos es la influencia positiva que he podido tener
+                en quienes me rodean. Me esfuerzo por compartir ideas útiles, motivar a otros y
+                mostrar que es posible alcanzar grandes cosas con esfuerzo y visión. Saber que
+                inspiro a otros me llena de orgullo y me anima a seguir creciendo.
+            </p>
+        </div>
+    </section>
+
+    <!-- BOTÓN VOLVER -->
+    <div class="volver">
+        <button onclick="volverInicio()">Volver a la Página Principal</button>
+    </div>
+
+</main>
+
+<footer>
+    © Era Napoleónica — Logros
+</footer>
+
+<!-- ====== JAVASCRIPT INTERNO ====== -->
+<script>
+    function volverInicio() {
+        window.location.href = "index.html";
+    }
+
+    // Animación de entrada suave
+    const bloques = document.querySelectorAll(".fade");
+
+    window.addEventListener("load", () => {
+        bloques.forEach((b, i) => {
+            b.style.opacity = "0";
+            b.style.transform = "translateY(40px)";
+
+            setTimeout(() => {
+                b.style.transition = "all 1s ease";
+                b.style.opacity = "1";
+                b.style.transform = "translateY(0)";
+            }, i * 250);
+        });
+    });
+</script>
+
+</body>
+</html>

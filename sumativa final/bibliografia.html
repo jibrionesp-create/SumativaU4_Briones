@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Bibliografía | Napoleón Bonaparte</title>
+
+    <style>
+        :root {
+            --oro: #d4af37;
+            --marron: #2b1d0e;
+            --pergamino: #f5e6c8;
+            --oscuro: #1a1108;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Georgia", serif;
+            background: radial-gradient(circle at top, #3b2612, var(--oscuro));
+            color: var(--pergamino);
+            line-height: 1.8;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to bottom, #3b2612, #1a1108);
+            border-bottom: 5px solid var(--oro);
+        }
+
+        header h1 {
+            color: var(--oro);
+            font-size: 3rem;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        /* ===== IMAGEN PRINCIPAL ===== */
+        .imagen-principal img {
+            width: 100%;
+            border: 5px solid var(--oro);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+            margin-bottom: 50px;
+        }
+
+        /* ===== TEXTO ===== */
+        .texto p {
+            margin-bottom: 25px;
+            text-align: justify;
+            font-size: 1.05rem;
+        }
+
+        /* ===== BOTÓN ===== */
+        .volver {
+            text-align: center;
+            margin-top: 70px;
+        }
+
+        .volver button {
+            background: linear-gradient(to right, var(--oro), #b89b5e);
+            color: var(--oscuro);
+            border: none;
+            padding: 15px 45px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+            transition: all 0.3s ease;
+        }
+
+        .volver button:hover {
+            transform: scale(1.08);
+            background: linear-gradient(to right, #f1d27a, var(--oro));
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--oscuro);
+            border-top: 4px solid var(--oro);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bibliografía</h1>
+</header>
+
+<main>
+
+    <!-- IMAGEN -->
+    <section class="imagen-principal fade">
+        <img src="bibliografia.png" alt="Napoleón Bonaparte">
+    </section>
+
+    <!-- TEXTO -->
+    <section class="texto fade">
+        <p>
+            Napoleón se describe a sí mismo como un hombre movido por la ambición de crecer, aprender
+            y dejar una huella duradera en el mundo que lo rodea. Desde muy joven sintió una fuerte
+            inclinación por el orden, la estrategia y la toma de decisiones, cualidades que con el
+            tiempo se convirtieron en la base de su identidad. Él mismo reconoce que su vida ha sido
+            un camino lleno de desafíos, pero también de oportunidades que ha sabido aprovechar con
+            determinación y claridad.
+        </p>
+
+        <p>
+            Habla con convicción de la disciplina como un valor fundamental. Según él, nada grande se
+            logra sin constancia, y es precisamente esta actitud la que lo ha llevado a superar
+            obstáculos que muchos considerarían imposibles. A lo largo de su camino, ha desarrollado
+            una visión estratégica que le permite anticipar escenarios, analizar situaciones y tomar
+            decisiones que impulsan tanto su propio crecimiento como el de quienes confían en él.
+        </p>
+
+        <p>
+            Al compartir sus vivencias, suele destacar la importancia del liderazgo. Para él,
+            liderar no es simplemente dar órdenes, sino inspirar, comprender y actuar con
+            responsabilidad. Considera que un verdadero líder es aquel capaz de influir con el
+            ejemplo y de guiar a los demás hacia un objetivo común.
+        </p>
+
+        <p>
+            Otro punto relevante en su historia es su pasión por el conocimiento. A Napoleón le gusta
+            explorar temas, investigar, leer y estudiar el funcionamiento de las cosas. Esta
+            curiosidad constante lo ayuda a mantenerse actualizado y abrir nuevas puertas a ideas
+            innovadoras.
+        </p>
+
+        <p>
+            Finalmente, Napoleón se define como un hombre que busca dejar un legado significativo.
+            No desea ser recordado solo por sus acciones, sino también por su forma de pensar, su
+            disciplina y su capacidad de transformar retos en oportunidades. Hoy continúa
+            construyendo su historia con la misma energía, visión y determinación que lo han
+            acompañado desde el inicio.
+        </p>
+    </section>
+
+    <!-- BOTÓN VOLVER -->
+    <div class="volver">
+        <button onclick="volverInicio()">Volver a la Página Principal</button>
+    </div>
+
+</main>
+
+<footer>
+    © Era Napoleónica — Bibliografía
+</footer>
+
+<!-- ===== JAVASCRIPT INTERNO ===== -->
+<script>
+    function volverInicio() {
+        window.location.href = "index.html";
+    }
+
+    const bloques = document.querySelectorAll(".fade");
+
+    window.addEventListener("load", () => {
+        bloques.forEach((b, i) => {
+            b.style.opacity = "0";
+            b.style.transform = "translateY(40px)";
+
+            setTimeout(() => {
+                b.style.transition = "all 1s ease";
+                b.style.opacity = "1";
+                b.style.transform = "translateY(0)";
+            }, i * 250);
+        });
+    });
+</script>
+
+</body>
+</html>
+     

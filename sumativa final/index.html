@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Napoleón Bonaparte | Liderazgo y Legado</title>
+
+    <!-- ================= ESTILOS INTERNOS ================= -->
+    <style>
+        :root {
+            --oro: #d4af37;
+            --marron: #2b1d0e;
+            --rojo-imperial: #7a1c1c;
+            --pergamino: #f5e6c8;
+            --oscuro: #1a1108;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Georgia", serif;
+            background: radial-gradient(circle at top, #3b2612, var(--oscuro));
+            color: var(--pergamino);
+            line-height: 1.7;
+        }
+
+        /* ================= HEADER ================= */
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(to bottom, #3b2612, #1a1108);
+            border-bottom: 5px solid var(--oro);
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            color: var(--oro);
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.85;
+        }
+
+        /* ================= CONTENEDOR ================= */
+        main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        /* ================= HERO ================= */
+        .hero {
+            display: grid;
+            grid-template-columns: 2fr 3fr;
+            gap: 40px;
+            margin-bottom: 80px;
+            align-items: center;
+        }
+
+        .hero video {
+            width: 100%;
+            border: 5px solid var(--oro);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            border-radius: 4px;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            text-align: justify;
+        }
+
+        /* ================= CARDS ================= */
+        .cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 80px;
+        }
+
+        .card {
+            background: linear-gradient(to bottom, #3b2612, #2b1d0e);
+            border: 4px solid var(--oro);
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+            transition: transform 0.4s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            border: 3px solid var(--oro);
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            color: var(--oro);
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            margin-bottom: 20px;
+        }
+
+        /* ================= BOTONES ================= */
+        button {
+            background: linear-gradient(to right, var(--oro), #b89b5e);
+            color: var(--oscuro);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: linear-gradient(to right, #f1d27a, var(--oro));
+            transform: scale(1.05);
+        }
+
+        /* ================= CONTENIDO OCULTO ================= */
+        .detalle {
+            display: none;
+            margin-top: 15px;
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        /* ================= BLOQUE INFERIOR ================= */
+        .final {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .final img {
+            width: 100%;
+            border: 4px solid var(--oro);
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: var(--oscuro);
+            border-top: 4px solid var(--oro);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Napoleón Bonaparte</h1>
+    <p>Orden · Estrategia · Grandeza</p>
+</header>
+
+<main>
+
+    <!-- HERO CON VIDEO -->
+    <section class="hero fade">
+        <video id="videoHero" autoplay muted loop playsinline>
+            <source src="video.mp4" type="video/mp4">
+            Tu navegador no soporta video HTML5.
+        </video>
+
+        <p>
+            Napoleón se presenta como un líder incansable, siempre atento a cada detalle y decidido
+            a convertir cualquier reto en una oportunidad. Le apasiona el orden, la estrategia y la
+            construcción de ideas que trasciendan. Habla con energía, sueña en grande y actúa con una
+            determinación que inspira a todos a su alrededor. Su presencia transmite claridad,
+            dirección y un deseo constante de superación.
+        </p>
+    </section>
+
+    <!-- CARDS -->
+    <section class="cards">
+
+        <div class="card fade">
+            <img src="imagen2.png" alt="Logros de Napoleón">
+            <h2>Logros</h2>
+            <p>
+                Decisiones audaces que cambiaron el rumbo de la historia.
+            </p>
+        <a href="logros.html">
+    <button>Ver Logros</button>
+</a>
+
+            </div>
+        </div>
+
+        <div class="card fade">
+            <img src="imagen3.png" alt="Bibliografía de Napoleón">
+            <h2>Bibliografía</h2>
+            <p>
+                Obras que retratan su carácter, visión y legado.
+            </p>
+          <a href="bibliografia.html">
+    <button>Ver Infografía</button>
+</a>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- BLOQUE FINAL -->
+    <section class="final fade">
+        <div></div>
+        <img src="imagen2.png" alt="Detalle Napoleón">
+    </section>
+
+</main>
+
+<footer>
+    © Era Napoleónica — Proyecto Web
+</footer>
+
+<!-- ================= JAVASCRIPT INTERNO ================= -->
+<script>
+    // Mostrar / ocultar detalles
+    function toggleDetalle(id, boton) {
+        const elemento = document.getElementById(id);
+        const visible = elemento.style.display === "block";
+
+        elemento.style.display = visible ? "none" : "block";
+        boton.textContent = visible
+            ? boton.textContent.replace("Ocultar", "Ver")
+            : boton.textContent.replace("Ver", "Ocultar");
+    }
+
+    // Asegurar reproducción continua del video
+    const video = document.getElementById("videoHero");
+
+    video.addEventListener("canplay", () => {
+        video.play().catch(() => {});
+    });
+
+    // Animación de entrada profesional
+    const secciones = document.querySelectorAll(".fade");
+
+    window.addEventListener("load", () => {
+        secciones.forEach((sec, i) => {
+            sec.style.opacity = "0";
+            sec.style.transform = "translateY(40px)";
+
+            setTimeout(() => {
+                sec.style.transition = "all 1s ease";
+                sec.style.opacity = "1";
+                sec.style.transform = "translateY(0)";
+            }, i * 300);
+        });
+    });
+</script>
+
+</body>
+</html>
